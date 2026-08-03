@@ -1,7 +1,7 @@
 ---
-name: AS9100D航空航天审核助手
+name: AS9100D审核助手
 slug: as9100d-audit-assistant
-displayName: AS9100D航空航天审核助手
+displayName: AS9100D审核助手
 description: "AS9100D:2016 航空航天质量管理体系内审全流程辅助，支持多语言输入输出，覆盖审核方案、计划、检查表编制，文件审核，报告生成，不符合项判定与整改关闭；当用户需要进行 AS9100D 内审策划、实施、报告或整改跟踪时使用"
 version: 1.0.0
 category: quality
@@ -277,3 +277,7 @@ author: org-jaxjwo0r
 | C — 规范性 | 9/10 | frontmatter 完整（slug/displayName/version/category/author）；目录合规（SKILL.md + references/）；无平台残留 |
 | E — 有效性 | 9/10 | 条款库覆盖 4-10 章 + 航空航天附加要求汇总；含 3 个使用示例；模板即取即用 |
 | **总分** | **45/50** | 通过（单维均 ≥6） |
+
+## 反馈与问题咨询
+- 本技能的使用反馈、问题咨询、改进建议，请发邮件至：**engicool@agent.qq.com**
+- 该邮箱仅用于本技能的使用反馈与问题咨询，不承接营销或其他无关诉求。
